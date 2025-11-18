@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>موقعي البسيط</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">موقعي</h1>
+      <button id="navToggle" class="nav-toggle" aria-label="قائمة">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#">الرئيسية</a>
+        <a href="#features">الخدمات</a>
+        <a href="#contact">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>مرحبًا بك في موقعي</h2>
+        <p>هذا موقع تجريبي بسيط مُعد بسرعة. أضف المحتوى الخاص بك بسهولة.</p>
+        <a class="btn" href="#contact">تواصل معنا</a>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <article>
+        <h3>تصميم مستجيب</h3>
+        <p>يعمل الموقع بشكل جيد على الهاتف واللوحة والحاسوب.</p>
+      </article>
+      <article>
+        <h3>سهل التخصيص</h3>
+        <p>غيّر الألوان والنصوص والصور بسرعة.</p>
+      </article>
+      <article>
+        <h3>خفيف وسريع</h3>
+        <p>قليل الاعتماديات ويسرع التحميل.</p>
+      </article>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>اتصل بنا</h3>
+      <form id="contactForm">
+        <label>الاسم<input type="text" name="name" required></label>
+        <label>البريد الإلكتروني<input type="email" name="email" required></label>
+        <label>الرسالة<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">إرسال</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 موقعي. كل الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
